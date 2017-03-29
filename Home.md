@@ -1,6 +1,6 @@
 Welcome to the Maze wiki!
 
-i'm going to tell you whats coming in later updates
+I'm going to tell you what's coming in later updates:
 
     *adding enemies
     *expanding the maze
